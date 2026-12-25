@@ -6,14 +6,14 @@ Install weside CLI tools via Homebrew.
 
 ```bash
 brew tap weside-ai/tap
-brew install weside
+brew install weside-cli
 ```
 
-## Available Formulae
+## Available casks
 
-| Formula | Description |
+| Cask | Description |
 |---------|-------------|
-| `weside` | CLI for the weside.ai AI Companion Platform |
+| `weside-cli` | CLI for the weside.ai AI Companion Platform |
 
 ## Links
 
